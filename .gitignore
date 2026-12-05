@@ -1,0 +1,24 @@
+
+# Eclipse / Java generated output
+/build/
+/bin/
+*.class
+*.war
+*.ear
+
+# Local IDE metadata
+.metadata/
+.settings/org.eclipse.core.resources.prefs
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Local environment / secrets
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
